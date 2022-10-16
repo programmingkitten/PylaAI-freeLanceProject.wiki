@@ -1,0 +1,2 @@
+I have botted over 30 accounts with this bot. One account gets to lvl 30 for around 3 days. 
+https://www.op.gg/summoners/eune/Cuddlyan is the last acc I started botting because I use my laptop for other stuff. 
